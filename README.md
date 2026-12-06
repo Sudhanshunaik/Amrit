@@ -82,3 +82,9 @@ Democratizing access to ecosystem data through native voice and global chat inte
 
 ---
 *Built with ❤️ for the protection of Goan traditional farming ecosystems.*
+
+---
+## Contributors
+
+- **Sudhanshu Naik** ([@Sudhanshunaik](https://github.com/Sudhanshunaik))
+- **Arjit Pai** ([@Arjit-Pai](https://github.com/Arjit-Pai)) — Collaborator & Developer
